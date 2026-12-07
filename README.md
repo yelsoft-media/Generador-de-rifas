@@ -74,6 +74,6 @@ Abre la URL indicada en la terminal. El acceso al panel está en `/admin/login`.
 
 Configura el entorno del servidor, genera el cliente Prisma y revisa las migraciones antes de compilar. El script `build` no inicializa la base de datos. Mantén las credenciales fuera del repositorio y respalda los datos antes de aplicar cambios de estructura.
 
-## Mantenimiento
+## Créditos
 
-Proyecto mantenido por [Yelsoft Media](https://github.com/yelsoft-media).
+Desarrollado por [Yelsoft Media Studios](https://github.com/yelsoft-media).
